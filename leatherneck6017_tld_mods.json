@@ -513,6 +513,49 @@
 		{
 			"type": "mod",
 			"version": "1.0.0",
+			"name": "ArrowModRenewed",
+			"displayName": "Arrow Mod Renewed",
+			"author": "leatherneck6017",
+			"previousAuthors": "ttr",
+			"released": "2026-11-19",
+			"updated": "2026-11-19",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-ArrowModRenewed/releases/download/v1.0.0/ArrowModRenewed.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-ArrowModRenewed",
+			"description": "Arrow Mod Renewed updates ttr's classic Arrow Mod for modern versions of The Long Dark. You can adjust arrow and arrowhead crafting times, craft arrows anywhere without a workbench (with an adjustable time penalty), and unlock a mid to late-game recipe to carve arrow shafts from hardwood.",
+			"tags": "arrows, arrowheads, crafting, archery, hardwood, qol",
+			"categories": [
+				"Gameplay",
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-ArrowModRenewed/releases/download/v1.0.0/ArrowModRenewed.dll"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
 			"name": "MissingCraftingIconFix",
 			"displayName": "Missing Crafting Icon Fix",
 			"author": "",
@@ -546,90 +589,6 @@
 				"enable": true,
 				"downloads": [
 					"https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases/download/v1.0.0/MissingCraftingIconFix.dll"
-				]
-			},
-			"aliases": []
-		},
-		{
-			"type": "mod",
-			"version": "1.0",
-			"name": "FuelFromFat",
-			"displayName": "Fuel From Fat",
-			"author": "",
-			"previousAuthors": "",
-			"released": "2026-01-24",
-			"updated": "2026-01-24",
-			"downloadURL": "https://github.com/leatherneck6017/TLD_FuelFromFat/releases/download/v1/FuelFromFat.modcomponent",
-			"modURL": "https://github.com/leatherneck6017/TLD_FuelFromFat",
-			"description": "Fuel From Fat adds a recipe that lets you turn animal fat into lantern fuel.",
-			"tags": "fuel, animal fat, lantern, crafting, recipe",
-			"categories": [
-				"Gameplay"
-			],
-			"gameversion": [
-				"vanilla"
-			],
-			"images": [],
-			"dependencies": [
-				"ModComponent"
-			],
-			"status": {
-				"working": true,
-				"beta": false,
-				"patchnotes": "",
-				"notes": "",
-				"issues": ""
-			},
-			"testedon": {
-				"tldversion": "2.60",
-				"mlversion": "0.7.2.0"
-			},
-			"updater": {
-				"enable": true,
-				"downloads": [
-					"https://github.com/leatherneck6017/TLD_FuelFromFat/releases/download/v1/FuelFromFat.modcomponent"
-				]
-			},
-			"aliases": []
-		},
-		{
-			"type": "mod",
-			"version": "1.0",
-			"name": "RabbitBroth",
-			"displayName": "Rabbit Broth",
-			"author": "",
-			"previousAuthors": "",
-			"released": "2026-01-22",
-			"updated": "2026-01-22",
-			"downloadURL": "https://github.com/leatherneck6017/TLD_RabbitBroth/releases/download/V1/RabbitBroth.modcomponent",
-			"modURL": "https://github.com/leatherneck6017/TLD_RabbitBroth",
-			"description": "Rabbit Broth adds a new recipe to cook broth from rabbit meat, water and salt.",
-			"tags": "rabbit, broth, cooking, recipe, food",
-			"categories": [
-				"Gameplay"
-			],
-			"gameversion": [
-				"vanilla"
-			],
-			"images": [],
-			"dependencies": [
-				"ModComponent"
-			],
-			"status": {
-				"working": true,
-				"beta": false,
-				"patchnotes": "",
-				"notes": "",
-				"issues": ""
-			},
-			"testedon": {
-				"tldversion": "2.60",
-				"mlversion": "0.7.2.0"
-			},
-			"updater": {
-				"enable": true,
-				"downloads": [
-					"https://github.com/leatherneck6017/TLD_RabbitBroth/releases/download/V1/RabbitBroth.modcomponent"
 				]
 			},
 			"aliases": []
