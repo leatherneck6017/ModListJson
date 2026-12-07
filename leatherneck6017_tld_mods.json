@@ -324,7 +324,9 @@
 			"gameversion": [
 				"vanilla"
 			],
-			"images": [],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_nearbylightswitch.jpg"
+			],
 			"dependencies": [
 				"ModSettings",
 				"House Lights"
@@ -350,46 +352,6 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.1.2",
-			"name": "CraftingSearch",
-			"displayName": "Crafting Search",
-			"author": "",
-			"previousAuthors": "",
-			"released": "2026-11-23",
-			"updated": "2026-11-28",
-			"downloadURL": "https://github.com/leatherneck6017/TLD-CraftingSearch/releases/download/v1.1.2/CraftingSearch.dll",
-			"modURL": "https://github.com/leatherneck6017/TLD-CraftingSearch",
-			"description": "Crafting Search adds a live search bar to the crafting menu so you can filter blueprints by name, required ingredients, or both.",
-			"tags": "crafting, search, blueprints, ingredients, qol",
-			"categories": [
-				"Quality of Life"
-			],
-			"gameversion": [
-				"vanilla"
-			],
-			"images": [],
-			"dependencies": [],
-			"status": {
-				"working": true,
-				"beta": false,
-				"patchnotes": "",
-				"notes": "",
-				"issues": ""
-			},
-			"testedon": {
-				"tldversion": "2.60",
-				"mlversion": "0.7.2.0"
-			},
-			"updater": {
-				"enable": true,
-				"downloads": [
-					"https://github.com/leatherneck6017/TLD-CraftingSearch/releases/download/v1.1.2/CraftingSearch.dll"
-				]
-			},
-			"aliases": []
-		},
-		{
-			"type": "mod",
 			"version": "1.0.4",
 			"name": "AutoResumeSurvival",
 			"displayName": "Auto Resume Survival",
@@ -407,7 +369,9 @@
 			"gameversion": [
 				"vanilla"
 			],
-			"images": [],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_autoresumesurvival.jpg"
+			],
 			"dependencies": [],
 			"status": {
 				"working": true,
@@ -530,7 +494,9 @@
 			"gameversion": [
 				"vanilla"
 			],
-			"images": [],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_arrowmodrenewed.jpg"
+			],
 			"dependencies": [
 				"ModSettings"
 			],
@@ -572,7 +538,9 @@
 			"gameversion": [
 				"vanilla"
 			],
-			"images": [],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_missingcraftingiconfix.jpg"
+			],
 			"dependencies": [],
 			"status": {
 				"working": true,
