@@ -1,0 +1,638 @@
+{
+	"version": "2",
+	"author": "leatherneck6017",
+	"authorURL": "https://github.com/leatherneck6017?tab=repositories",
+	"supportURL": "",
+	"mods": [
+		{
+			"type": "mod",
+			"version": "1.0.2",
+			"name": "SearchEverything",
+			"displayName": "Search Everything",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-01",
+			"updated": "2026-12-07",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-SearchEverything/releases/download/v1.0.2/SearchEverything-v1.0.2.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-SearchEverything",
+			"description": "Search Everything adds search boxes to the recipe book, backpack, container transfer screen and crafting menu, plus an ALL tab in the recipe book that lists every recipe in one place.",
+			"tags": "search, recipe book, backpack, container, crafting, blueprints, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_searcheverything.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-SearchEverything/releases/download/v1.0.2/SearchEverything-v1.0.2.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "PlacementNudge",
+			"displayName": "Placement Nudge",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-05",
+			"updated": "2026-12-05",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.0/PlacementNudge-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-PlacementNudge",
+			"description": "Placement Nudge lets you fine-tune where an item or piece of furniture sits while you're placing it. Move it with the arrow keys, raise and lower it with PAGE UP and PAGE DOWN, then put it down where you want it.",
+			"tags": "placement, nudge, decorating, furniture, safehouse, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_placementnudge.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.0/PlacementNudge-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "WalkWhileEating",
+			"displayName": "Walk While Eating",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-04",
+			"updated": "2026-12-04",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-WalkWhileEating/releases/download/v1.0.0/WalkWhileEating-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-WalkWhileEating",
+			"description": "Walk While Eating lets you keep moving while the eating and drinking progress bar runs. You can walk and look around while you finish your meal or your tea, but you can't sprint until the bar is done.",
+			"tags": "walking, eating, drinking, movement, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_walkwhileeating.jpg"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-WalkWhileEating/releases/download/v1.0.0/WalkWhileEating-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "Hydrate",
+			"displayName": "Hydrate!",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-02",
+			"updated": "2026-12-02",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-Hydrate/releases/download/v1.0.0/Hydrate-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-Hydrate",
+			"description": "Hydrate! adds an optional DRINK WATER hotkey, plus a yellow line at the top of the screen after you drink that shows how much potable water is still in your pack, like POTABLE WATER LEFT: 1.25 L.",
+			"tags": "water, drink, hotkey, hud, hydration, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_hydrate.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-Hydrate/releases/download/v1.0.0/Hydrate-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "FireForecast",
+			"displayName": "Fire Forecast",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-30",
+			"updated": "2026-11-30",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-FireForecast/releases/download/v1.0.0/FireForecast-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-FireForecast",
+			"description": "Fire Forecast shows what the highlighted piece of fuel will add to your fire, with a label under the stats box on the ADD FUEL panel like ADDS +1H 30M, +6°C.",
+			"tags": "fire, fuel, add fuel, preview, stove, campfire, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_fireforecast.jpg"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-FireForecast/releases/download/v1.0.0/FireForecast-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "PlaceItemScroll",
+			"displayName": "Place Item Scroll",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-29",
+			"updated": "2026-11-29",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-PlaceItemScroll",
+			"description": "Place Item Scroll lets you scroll through the PLACE ITEM picker on campfires and stoves with the mouse wheel. Scroll up for the previous item and down for the next one, then hit SELECT like you normally would.",
+			"tags": "mouse wheel, scroll, place item, cooking, campfire, stove, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_placeitemscroll.jpg"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.1",
+			"name": "ModSettingsSearch",
+			"displayName": "Mod Settings Search",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-27",
+			"updated": "2026-11-29",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.0.1/ModSettingsSearch-v1.0.1.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-ModSettingsSearch",
+			"description": "Mod Settings Search adds a search to the MOD SETTINGS screen. Click SEARCH next to the mod picker (or press Ctrl+F), type a few letters, and pick the mod from the list to jump straight to its settings page.",
+			"tags": "mod settings, search, options, menu, qol",
+			"categories": [
+				"Quality of Life",
+				"Utility Mod"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.0.1/ModSettingsSearch-v1.0.1.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "NearbyLightSwitch",
+			"displayName": "Nearby Light Switch",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-28",
+			"updated": "2026-11-28",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-NearbyLightSwitch/releases/download/v1.0.0/NearbyLightSwitch-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-NearbyLightSwitch",
+			"description": "Nearby Light Switch is a small companion to House Lights that adds a keybind to toggle the nearest light switch when you're within reach of it. It also remembers whether the lights were on in each scene and restores that when you come back.",
+			"tags": "lights, light switch, house lights, keybind, cabin, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings",
+				"House Lights"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-NearbyLightSwitch/releases/download/v1.0.0/NearbyLightSwitch-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.1.2",
+			"name": "CraftingSearch",
+			"displayName": "Crafting Search",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-23",
+			"updated": "2026-11-28",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-CraftingSearch/releases/download/v1.1.2/CraftingSearch.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-CraftingSearch",
+			"description": "Crafting Search adds a live search bar to the crafting menu so you can filter blueprints by name, required ingredients, or both.",
+			"tags": "crafting, search, blueprints, ingredients, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-CraftingSearch/releases/download/v1.1.2/CraftingSearch.dll"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.4",
+			"name": "AutoResumeSurvival",
+			"displayName": "Auto Resume Survival",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-22",
+			"updated": "2026-11-27",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-AutoResumeSurvival/releases/download/v1.0.4/AutoResumeSurvival.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-AutoResumeSurvival",
+			"description": "Auto Resume Survival automatically goes from game startup to the SURVIVAL menu, picks RESUME, and opens the pause menu once your save finishes loading, so you start in a paused state.",
+			"tags": "auto resume, startup, survival, pause, loading, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-AutoResumeSurvival/releases/download/v1.0.4/AutoResumeSurvival.dll"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.2",
+			"name": "BackgroundLoading",
+			"displayName": "Background Loading",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-25",
+			"updated": "2026-11-25",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-BackgroundLoading/releases/download/v1.0.2/BackgroundLoading.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-BackgroundLoading",
+			"description": "Background Loading keeps The Long Dark loading while its window is unfocused, so alt-tabbing during a load doesn't stall it. Once the load is done, the game goes back to pausing when unfocused, just like vanilla.",
+			"tags": "background, loading, alt-tab, focus, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-BackgroundLoading/releases/download/v1.0.2/BackgroundLoading.dll"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.1",
+			"name": "ModdedBlueprintUtils",
+			"displayName": "Modded Blueprint Utils",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-24",
+			"updated": "2026-11-25",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils/releases/download/v1.0.1/ModdedBlueprintUtils.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils",
+			"description": "Modded Blueprint Utils is a utility mod that figures out which other mod added a crafting blueprint. It writes a source report and gives other mods, like Crafting Search, a way to look up where a recipe came from.",
+			"tags": "blueprints, crafting, utility, library, mod attribution",
+			"categories": [
+				"Utility Mod"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils/releases/download/v1.0.1/ModdedBlueprintUtils.dll"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "MissingCraftingIconFix",
+			"displayName": "Missing Crafting Icon Fix",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-11-18",
+			"updated": "2026-11-18",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases/download/v1.0.0/MissingCraftingIconFix.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-MissingCraftingIconFix",
+			"description": "Missing Crafting Icon Fix restores missing blueprint icons in the crafting menu and stops the NullReferenceException console spam caused by older or unupdated mods.",
+			"tags": "crafting, icons, blueprints, fix, utility",
+			"categories": [
+				"Utility Mod"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases/download/v1.0.0/MissingCraftingIconFix.dll"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0",
+			"name": "FuelFromFat",
+			"displayName": "Fuel From Fat",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-01-24",
+			"updated": "2026-01-24",
+			"downloadURL": "https://github.com/leatherneck6017/TLD_FuelFromFat/releases/download/v1/FuelFromFat.modcomponent",
+			"modURL": "https://github.com/leatherneck6017/TLD_FuelFromFat",
+			"description": "Fuel From Fat adds a recipe that lets you turn animal fat into lantern fuel.",
+			"tags": "fuel, animal fat, lantern, crafting, recipe",
+			"categories": [
+				"Gameplay"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModComponent"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD_FuelFromFat/releases/download/v1/FuelFromFat.modcomponent"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0",
+			"name": "RabbitBroth",
+			"displayName": "Rabbit Broth",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-01-22",
+			"updated": "2026-01-22",
+			"downloadURL": "https://github.com/leatherneck6017/TLD_RabbitBroth/releases/download/V1/RabbitBroth.modcomponent",
+			"modURL": "https://github.com/leatherneck6017/TLD_RabbitBroth",
+			"description": "Rabbit Broth adds a new recipe to cook broth from rabbit meat, water and salt.",
+			"tags": "rabbit, broth, cooking, recipe, food",
+			"categories": [
+				"Gameplay"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModComponent"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD_RabbitBroth/releases/download/V1/RabbitBroth.modcomponent"
+				]
+			},
+			"aliases": []
+		}
+	]
+}
