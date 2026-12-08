@@ -50,14 +50,14 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"name": "PlacementNudge",
 			"displayName": "Placement Nudge",
 			"author": "",
 			"previousAuthors": "",
 			"released": "2026-12-05",
-			"updated": "2026-12-05",
-			"downloadURL": "https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.0/PlacementNudge-v1.0.0.zip",
+			"updated": "2026-12-07",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.1/PlacementNudge-v1.0.1.zip",
 			"modURL": "https://github.com/leatherneck6017/TLD-PlacementNudge",
 			"description": "Placement Nudge lets you fine-tune where an item or piece of furniture sits while you're placing it. Move it with the arrow keys, raise and lower it with PAGE UP and PAGE DOWN, then put it down where you want it.",
 			"tags": "placement, nudge, decorating, furniture, safehouse, qol",
@@ -87,7 +87,7 @@
 			"updater": {
 				"enable": true,
 				"downloads": [
-					"https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.0/PlacementNudge-v1.0.0.zip"
+					"https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.1/PlacementNudge-v1.0.1.zip"
 				]
 			},
 			"aliases": []
