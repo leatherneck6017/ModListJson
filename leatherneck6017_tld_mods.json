@@ -6,14 +6,14 @@
 	"mods": [
 		{
 			"type": "mod",
-			"version": "1.1.0",
+			"version": "1.1.1",
 			"name": "ItemPicker",
 			"displayName": "Item Picker",
 			"author": "leatherneck6017",
 			"previousAuthors": "Digitalzombie",
 			"released": "2026-12-09",
 			"updated": "2026-12-09",
-			"downloadURL": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.1.0/ItemPicker-v1.1.0.zip",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.1.1/ItemPicker-v1.1.1.zip",
 			"modURL": "https://github.com/leatherneck6017/TLD-ItemPicker",
 			"description": "Item Picker lets you scoop up sticks, stones and other small items around you with one key press, instead of picking them up one at a time. It can also skip the inspection screen when you pick things up by hand. Picking up with the hotkey costs calories, and the cost goes up with the item's weight and how far away it was.",
 			"tags": "sticks, stones, pickup, hotkey, calories, qol",
@@ -23,7 +23,9 @@
 			"gameversion": [
 				"vanilla"
 			],
-			"images": [],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_itempicker.jpg"
+			],
 			"dependencies": [
 				"ModSettings"
 			],
@@ -41,7 +43,7 @@
 			"updater": {
 				"enable": true,
 				"downloads": [
-					"https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.1.0/ItemPicker-v1.1.0.zip"
+					"https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.1.1/ItemPicker-v1.1.1.zip"
 				]
 			},
 			"aliases": []
