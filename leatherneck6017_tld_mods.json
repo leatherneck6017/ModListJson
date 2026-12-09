@@ -264,14 +264,14 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.0.1",
+			"version": "1.1.0",
 			"name": "ModSettingsSearch",
 			"displayName": "Mod Settings Search",
 			"author": "",
 			"previousAuthors": "",
 			"released": "2026-11-27",
-			"updated": "2026-11-29",
-			"downloadURL": "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.0.1/ModSettingsSearch-v1.0.1.zip",
+			"updated": "2026-12-08",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.1.0/ModSettingsSearch-v1.1.0.zip",
 			"modURL": "https://github.com/leatherneck6017/TLD-ModSettingsSearch",
 			"description": "Mod Settings Search adds a search to the MOD SETTINGS screen. Click SEARCH next to the mod picker (or press Ctrl+F), type a few letters, and pick the mod from the list to jump straight to its settings page.",
 			"tags": "mod settings, search, options, menu, qol",
@@ -302,7 +302,7 @@
 			"updater": {
 				"enable": true,
 				"downloads": [
-					"https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.0.1/ModSettingsSearch-v1.0.1.zip"
+					"https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.1.0/ModSettingsSearch-v1.1.0.zip"
 				]
 			},
 			"aliases": []
