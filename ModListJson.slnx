@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+    <File Path="leatherneck6017_tld_mods.json" />
+  </Folder>
+  <Folder Name="/Solution Items/list icons/">
+    <File Path="list_icon_ModSettingsSearch.jpg" />
+    <File Path="list_icon_arrowmodrenewed.jpg" />
+    <File Path="list_icon_autoresumesurvival.jpg" />
+    <File Path="list_icon_fireforecast.jpg" />
+    <File Path="list_icon_hydrate.jpg" />
+    <File Path="list_icon_missingcraftingiconfix.jpg" />
+    <File Path="list_icon_nearbylightswitch.jpg" />
+    <File Path="list_icon_placeitemscroll.jpg" />
+    <File Path="list_icon_placementnudge.jpg" />
+    <File Path="list_icon_searcheverything.jpg" />
+    <File Path="list_icon_walkwhileeating.jpg" />
+  </Folder>
+</Solution>
