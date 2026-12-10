@@ -181,6 +181,50 @@
 		{
 			"type": "mod",
 			"version": "1.0.0",
+			"name": "RealisticEatingTime",
+			"displayName": "Realistic Eating Time",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-09",
+			"updated": "2026-12-09",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-RealisticEatingTime/releases/download/v1.0.0/RealisticEatingTime-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-RealisticEatingTime",
+			"description": "Realistic Eating Time makes eating and drinking take as long as the amount you're putting away. Heavier food takes longer to eat, and drinks take longer the more you drink. If you're nearly full, you only get the time for the part you'll finish.",
+			"tags": "eating, drinking, food, realism, time, immersion",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_realisticeatingtime.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-RealisticEatingTime/releases/download/v1.0.0/RealisticEatingTime-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
 			"name": "Hydrate",
 			"displayName": "Hydrate!",
 			"author": "",
