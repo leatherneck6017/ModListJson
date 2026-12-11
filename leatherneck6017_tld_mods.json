@@ -354,14 +354,14 @@
 		},
 		{
 			"type": "mod",
-			"version": "1.0.0",
+			"version": "1.1.0",
 			"name": "PlaceItemScroll",
 			"displayName": "Place Item Scroll",
 			"author": "",
 			"previousAuthors": "",
 			"released": "2026-11-29",
-			"updated": "2026-11-29",
-			"downloadURL": "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip",
+			"updated": "2026-12-10",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.1.0/PlaceItemScroll-v1.1.0.zip",
 			"modURL": "https://github.com/leatherneck6017/TLD-PlaceItemScroll",
 			"description": "Place Item Scroll lets you scroll through the PLACE ITEM picker on campfires and stoves with the mouse wheel. Scroll up for the previous item and down for the next one, then hit SELECT like you normally would.",
 			"tags": "mouse wheel, scroll, place item, cooking, campfire, stove, qol",
@@ -389,7 +389,7 @@
 			"updater": {
 				"enable": true,
 				"downloads": [
-					"https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip"
+					"https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.1.0/PlaceItemScroll-v1.1.0.zip"
 				]
 			},
 			"aliases": []
