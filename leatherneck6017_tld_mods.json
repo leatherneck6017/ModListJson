@@ -6,6 +6,48 @@
 	"mods": [
 		{
 			"type": "mod",
+			"version": "1.0.0",
+			"name": "UltrawideFixes",
+			"displayName": "Ultrawide Fixes",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-11",
+			"updated": "2026-12-11",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-UltrawideFixes/releases/download/v1.0.0/UltrawideFixes-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-UltrawideFixes",
+			"description": "Ultrawide Fixes fixes held items and hands on ultrawide monitors (21:9, 32:9 and other wide screens) without touching your main FOV, and keeps the ESC menus centered instead of hugging the screen edges. The default sideways offset is based on your screen's aspect ratio, and the offset fades out while you aim so the sights stay centered.",
+			"tags": "ultrawide, fov, hands, menus, fix",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-UltrawideFixes/releases/download/v1.0.0/UltrawideFixes-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
 			"version": "1.2.0",
 			"name": "ItemPicker",
 			"displayName": "Item Picker",
