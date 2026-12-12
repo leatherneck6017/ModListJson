@@ -354,6 +354,50 @@
 		},
 		{
 			"type": "mod",
+			"version": "0.9.1",
+			"name": "ItemWeightTweaker",
+			"displayName": "Item Weight Tweaker",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-12",
+			"updated": "2026-12-13",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-ItemWeightTweaker/releases/download/v0.9.1/ItemWeightTweaker-v0.9.1.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-ItemWeightTweaker",
+			"description": "Item Weight Tweaker lets you lighten the items you carry, vanilla and modded alike. Set a weight for whole categories in Mod Settings, or fine-tune any single item from the inventory screen with a pencil and a vertical weight slider.",
+			"tags": "weight, inventory, encumbrance, items, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_itemweighttweaker.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": true,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-ItemWeightTweaker/releases/download/v0.9.1/ItemWeightTweaker-v0.9.1.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
 			"version": "1.0.0",
 			"name": "Hydrate",
 			"displayName": "Hydrate!",
