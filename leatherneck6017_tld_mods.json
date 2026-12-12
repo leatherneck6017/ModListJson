@@ -7,6 +7,50 @@
 		{
 			"type": "mod",
 			"version": "1.0.0",
+			"name": "RadialScrollWalk",
+			"displayName": "Radial Scroll & Walk",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-12",
+			"updated": "2026-12-12",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-RadialScrollWalk/releases/download/v1.0.0/RadialScrollWalk-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-RadialScrollWalk",
+			"description": "Radial Scroll & Walk splits the FOOD, DRINK and FIRST AID radials into pages when a category has more items than fit, so you can flip through them with the mouse wheel and reach every item. It also lets you keep walking with the movement keys while the radial is open, instead of stopping dead every time you open it.",
+			"tags": "radial, mouse wheel, scroll, pages, walking, movement, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_radialscrollwalk.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-RadialScrollWalk/releases/download/v1.0.0/RadialScrollWalk-v1.0.0.zip"
+				]
+			},
+			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
 			"name": "UltrawideFixes",
 			"displayName": "Ultrawide Fixes",
 			"author": "",
