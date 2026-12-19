@@ -868,6 +868,48 @@
 				]
 			},
 			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "BedrollsOnIce",
+			"displayName": "Bedrolls On Ice",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-18",
+			"updated": "2026-12-18",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-BedrollsOnIce/releases/download/v1.0.0/BedrollsOnIce-v1.0.0.zip",
+			"modURL": "https://github.com/leatherneck6017/TLD-BedrollsOnIce",
+			"description": "Bedrolls On Ice lets you put a bedroll down on ice, so you can set one up on a frozen lake or right next to your ice fishing holes. Broken or thin ice and every other vanilla placement rule still apply, and it's still just as cold out on the ice.",
+			"tags": "bedroll, ice, frozen lake, ice fishing, placement, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_bedrollsonice.jpg"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-BedrollsOnIce/releases/download/v1.0.0/BedrollsOnIce-v1.0.0.zip"
+				]
+			},
+			"aliases": []
 		}
 	]
 }
