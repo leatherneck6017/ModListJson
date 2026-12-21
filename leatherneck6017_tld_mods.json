@@ -910,6 +910,50 @@
 				]
 			},
 			"aliases": []
+		},
+		{
+			"type": "mod",
+			"version": "0.9.0",
+			"name": "TravoisExpanded",
+			"displayName": "Travois Expanded",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-12-21",
+			"updated": "2026-12-21",
+			"downloadURL": "https://github.com/leatherneck6017/TLD-TravoisExpanded/releases/download/v0.9.0/TravoisExpanded.dll",
+			"modURL": "https://github.com/leatherneck6017/TLD-TravoisExpanded",
+			"description": "Travois Expanded makes the travois a lot more useful. Tie a spare rope to a dropped travois at a rope climb and haul it up or lower it down, tow it while crouched, and repair it from your inventory with 1 cured deer hide, 1 cured maple sapling and a knife or hatchet. Hauling and lowering cost stamina like climbing the rope, scaled by how heavy the travois is.",
+			"tags": "travois, rope climb, haul, lower, crouch, repair, qol",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"tftft"
+			],
+			"images": [
+				"https://github.com/leatherneck6017/ModListJson/raw/master/list_icon_travoisexpanded.jpg"
+			],
+			"dependencies": [
+				"ModSettings"
+			],
+			"status": {
+				"working": true,
+				"beta": true,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2.0"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": [
+					"https://github.com/leatherneck6017/TLD-TravoisExpanded/releases/download/v0.9.0/TravoisExpanded.dll"
+				]
+			},
+			"aliases": []
 		}
 	]
 }
